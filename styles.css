@@ -14,5 +14,11 @@
 .tech-row span{padding:4px 9px;border-radius:999px;background:var(--surface-2);color:var(--accent);font-size:10px;font-weight:800;letter-spacing:.03em}
 .project-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;padding-top:24px}
 .project-actions .button{padding:10px 16px;font-size:13px}
+.project-card{transition:transform .2s,box-shadow .2s}
+.project-card:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.project-card:hover .project-image img{transform:none}
+.metrics{grid-template-columns:repeat(5,1fr)}
+.metrics small{display:block;margin-top:2px;font-size:11px;line-height:1.35;color:var(--muted)}
+@media(min-width:1200px){.applied-projects .project-grid{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:900px){.site-header nav{display:none}.hero{grid-template-columns:1fr;min-height:auto;padding-top:90px;gap:45px}.portrait-wrap{max-width:460px}.metrics{grid-template-columns:1fr 1fr}.project-card.featured{grid-template-columns:1fr}.expertise-grid{grid-template-columns:1fr 1fr}.patent-box{grid-template-columns:1fr}.section-block{padding:80px 0}}
 @media(max-width:600px){.section-shell{width:min(var(--max),calc(100% - 24px))}.hero h1{font-size:55px}.portrait-wrap{padding:0 20px}.status-card{position:relative;left:0;bottom:auto;margin-top:-15px}.metrics,.expertise-grid,.project-grid{grid-template-columns:1fr}.project-card.featured{grid-column:auto}.publication{grid-template-columns:56px 1fr}.publication>a{grid-column:2}.timeline:before{display:none}.timeline article{grid-template-columns:1fr;gap:8px}.timeline article>div:last-child:before{display:none}.contact-section{padding:90px 0}footer .section-shell{gap:10px;flex-direction:column}}

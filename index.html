@@ -57,6 +57,7 @@
       <article><strong>87%</strong><span>reduction in maximum balloon-marker error</span></article>
       <article><strong>61%</strong><span>reduction in maximum catheter-tip error</span></article>
       <article><strong>42 FPS</strong><span>real-time device tracking inference</span></article>
+      <article><strong>46%</strong><span>reduction in cardiac phase-matching error<small>angiography ↔ fluoroscopy</small></span></article>
     </section>
 
     <section id="research" class="section-shell section-block">
@@ -86,11 +87,11 @@
         </article>
 
         <article class="project-card">
-          <div class="project-image"><img src="assets/images/fimae_page.png" alt="FIMAE device tracking results and architecture" loading="lazy"></div>
+          <div class="project-image"><img src="assets/images/fimae_page.png" alt="FIMAE spatio-temporal self-supervised pretraining framework" loading="lazy"></div>
           <div class="project-body">
-            <div class="tag-row"><span>Self-Supervised Learning</span><span>JMI 2024</span></div>
-            <h3>FIMAE: Spatio-Temporal Pretraining for Device Tracking</h3>
-            <p>A frame-interpolation masked autoencoder learns fine inter-frame correspondence from unlabeled interventional X-ray sequences and powers a lightweight real-time tracker.</p>
+            <div class="tag-row"><span>Self-Supervised Learning</span><span>Foundation Models</span></div>
+            <h3>FIMAE: Spatio-Temporal Self-Supervised Pretraining</h3>
+            <p>A large-scale self-supervised pretraining framework that uses frame-interpolation-based masked autoencoding to learn fine inter-frame correspondence and motion-aware representations from unlabeled angiography and fluoroscopy sequences. The resulting spatio-temporal encoder provides transferable features for multiple downstream interventional imaging tasks.</p>
             <div class="link-row">
               <a href="https://saahilislam.github.io/FIMAE-SSL/" target="_blank" rel="noopener">Project page ↗</a>
               <a href="assets/papers/FIMAE_JMI_2024.pdf" target="_blank" rel="noopener">Paper ↗</a>
@@ -134,7 +135,6 @@
             <div class="tech-row" aria-label="Technologies used"><span>Self-supervised Learning</span><span>Transformers</span><span>Medical Imaging</span><span>Segmentation</span><span>PyTorch</span></div>
             <div class="project-actions">
               <a class="button secondary" href="assets/papers/Cyclic_SSL.pdf" target="_blank" rel="noopener">PDF</a>
-              <a class="button primary" href="#contact">Learn More</a>
             </div>
           </div>
         </article>
@@ -153,6 +153,19 @@
             <div class="project-actions">
               <a class="button primary" href="https://sitetrax.io/" target="_blank" rel="noopener">Visit SiteTrax</a>
             </div>
+          </div>
+        </article>
+
+        <article class="project-card applied-project-card stent-project">
+          <div class="project-image"><img src="assets/images/stent-visualization-enhanced.png" alt="Enhanced fluoroscopic visualisation of a coronary stent after marker-guided stabilisation and layer decomposition" loading="lazy"></div>
+          <div class="project-body">
+            <div class="tag-row"><span>Medical Imaging</span><span class="badge">Research Prototype</span></div>
+            <h3>Stent Visualisation Enhancement</h3>
+            <p>Tracked balloon markers are used to stabilise the fluoroscopy sequence around the stent, followed by layer decomposition to enhance stent visibility.</p>
+            <div class="project-details">
+              <p><strong>Workflow</strong>Detect and track the two balloon markers; use their positions to align consecutive fluoroscopy frames; stabilise the sequence around the implanted stent; apply layer decomposition and temporal enhancement; produce an image with improved stent visibility.</p>
+            </div>
+            <div class="tech-row" aria-label="Technologies used"><span>Medical Imaging</span><span>Computer Vision</span><span>Image Enhancement</span><span>Device Tracking</span><span>Fluoroscopy</span></div>
           </div>
         </article>
       </div>
