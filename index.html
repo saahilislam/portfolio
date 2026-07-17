@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Saahil Islam — Computer Vision and Machine Learning Researcher working on medical imaging, self-supervised learning, spatio-temporal transformers, and image-guided interventions." />
+  <meta name="theme-color" content="#0b2239" />
+  <title>Saahil Islam | Computer Vision & Medical AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Saahil Islam home">SI</a>
+    <nav aria-label="Primary navigation">
+      <a href="#research">Research</a>
+      <a href="#publications">Publications</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">◐</button>
+  </header>
+
+  <main id="top">
+    <section class="hero section-shell">
+      <div class="hero-copy">
+        <p class="eyebrow">Computer Vision · Medical AI · Self-Supervised Learning</p>
+        <h1>Saahil Islam</h1>
+        <h2>Building robust spatio-temporal AI for image-guided interventions.</h2>
+        <p class="hero-text">I am a computer vision and machine learning researcher focused on medical imaging, spatio-temporal transformers, self-supervised representation learning, and real-time clinical guidance systems.</p>
+        <div class="cta-row">
+          <a class="button primary" href="#research">Explore my research</a>
+          <a class="button secondary" href="assets/Saahil_Islam_CV.pdf" target="_blank" rel="noopener">View CV</a>
+        </div>
+        <div class="social-row" aria-label="Professional links">
+          <a href="https://github.com/saahilislam" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://linkedin.com/in/saahilislam" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://orcid.org/0000-0003-2631-8765" target="_blank" rel="noopener">ORCID</a>
+          <a href="mailto:saahil.islam@fau.de">Email</a>
+        </div>
+      </div>
+      <div class="portrait-wrap">
+        <div class="portrait-ring">
+          <img src="assets/images/profile.png" alt="Portrait of Saahil Islam" />
+        </div>
+        <div class="status-card">
+          <span class="status-dot"></span>
+          <div><strong>Based in Erlangen, Germany</strong><br><span>PhD Candidate · Applied AI Researcher</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="metrics section-shell" aria-label="Research highlights">
+      <article><strong>16M+</strong><span>clinical X-ray frames used for pretraining</span></article>
+      <article><strong>87%</strong><span>reduction in maximum balloon-marker error</span></article>
+      <article><strong>61%</strong><span>reduction in maximum catheter-tip error</span></article>
+      <article><strong>42 FPS</strong><span>real-time device tracking inference</span></article>
+    </section>
+
+    <section id="research" class="section-shell section-block">
+      <div class="section-heading">
+        <p class="eyebrow">Featured work</p>
+        <h2>Research that connects representation learning to clinical impact.</h2>
+        <p>My work follows a common thread: learn reliable motion-aware representations from large-scale unlabeled data, then turn them into practical systems for interventional imaging.</p>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card featured">
+          <div class="project-image"><img src="assets/images/unified_page.png" alt="Unified dynamic coronary roadmapping method overview" loading="lazy"></div>
+          <div class="project-body">
+            <div class="tag-row"><span>Dynamic Coronary Roadmapping</span><span>2026</span></div>
+            <h3>Unified ECG-Free Dynamic Coronary Roadmapping</h3>
+            <p>A unified spatio-temporal transformer jointly performs cardiac phase matching and catheter-tip tracking for accurate, real-time coronary roadmapping without relying on ECG signals.</p>
+            <ul>
+              <li>Pretrained backbone learned from 16 million angiography and fluoroscopy frames</li>
+              <li>Joint phase matching and catheter tracking in one efficient model</li>
+              <li>Confidence-aware majority voting for robust temporal predictions</li>
+            </ul>
+            <div class="link-row">
+              <a href="assets/papers/Unified_DRM_2026.pdf" target="_blank" rel="noopener">Paper ↗</a>
+              <a href="#contact">Discuss this work →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-image"><img src="assets/images/fimae_page.png" alt="FIMAE device tracking results and architecture" loading="lazy"></div>
+          <div class="project-body">
+            <div class="tag-row"><span>Self-Supervised Learning</span><span>JMI 2024</span></div>
+            <h3>FIMAE: Spatio-Temporal Pretraining for Device Tracking</h3>
+            <p>A frame-interpolation masked autoencoder learns fine inter-frame correspondence from unlabeled interventional X-ray sequences and powers a lightweight real-time tracker.</p>
+            <div class="link-row">
+              <a href="https://saahilislam.github.io/FIMAE-SSL/" target="_blank" rel="noopener">Project page ↗</a>
+              <a href="assets/papers/FIMAE_JMI_2024.pdf" target="_blank" rel="noopener">Paper ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-image"><img src="assets/images/hift_page.png" alt="HiFT supplementary cue learning and tracking framework" loading="lazy"></div>
+          <div class="project-body">
+            <div class="tag-row"><span>Device Tracking</span><span>MICCAI 2024</span></div>
+            <h3>HiFT: Historical Feature-Guided Tracking</h3>
+            <p>A general tracking framework combines motion-preserving spatio-temporal features, supplementary vessel cues, historical appearance, and trajectory information.</p>
+            <div class="link-row">
+              <a href="https://saahilislam.github.io/HIFT/" target="_blank" rel="noopener">Project page ↗</a>
+              <a href="assets/papers/HiFT_MICCAI_2024.pdf" target="_blank" rel="noopener">Paper ↗</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="expertise-section">
+      <div class="section-shell section-block">
+        <div class="section-heading compact">
+          <p class="eyebrow">Research focus</p>
+          <h2>Core expertise</h2>
+        </div>
+        <div class="expertise-grid">
+          <article><span>01</span><h3>Spatio-Temporal Learning</h3><p>Video transformers, temporal correspondence, motion modelling, feature matching, and sequential X-ray analysis.</p></article>
+          <article><span>02</span><h3>Self-Supervised Learning</h3><p>Masked image modelling, frame interpolation, weak supervision, pseudo-labels, and large-scale clinical pretraining.</p></article>
+          <article><span>03</span><h3>Medical Image Analysis</h3><p>Angiography, fluoroscopy, MRI, device tracking, segmentation, stent visualisation, and image-guided therapy.</p></article>
+          <article><span>04</span><h3>Applied AI Engineering</h3><p>PyTorch, Python, ONNX, real-time inference, Linux, HPC clusters, distributed training, and reproducible experimentation.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="publications" class="section-shell section-block">
+      <div class="section-heading">
+        <p class="eyebrow">Selected publications</p>
+        <h2>Research output</h2>
+      </div>
+      <div class="publication-list">
+        <article class="publication first-author">
+          <div class="pub-year">2026</div><div><span class="badge">First author</span><h3>A Unified Model for Highly Accurate ECG-Free Dynamic Coronary Roadmapping Using Spatio-Temporal Transformers</h3><p>Saahil Islam, Sebastian Piat, Venkatesh N. Murthy, Serkan Cimen, Puneet Sharma, Andreas Maier, Florin C. Ghesu</p><p class="venue">arXiv preprint · Medical Image Analysis submission</p></div><a href="assets/papers/Unified_DRM_2026.pdf" target="_blank" rel="noopener">PDF ↗</a>
+        </article>
+        <article class="publication first-author">
+          <div class="pub-year">2024</div><div><span class="badge">First author</span><h3>A Novel Tracking Framework for Devices in X-ray Leveraging Supplementary Cue-Driven Self-Supervised Features</h3><p>Saahil Islam et al.</p><p class="venue">MICCAI 2024</p></div><a href="assets/papers/HiFT_MICCAI_2024.pdf" target="_blank" rel="noopener">PDF ↗</a>
+        </article>
+        <article class="publication first-author">
+          <div class="pub-year">2024</div><div><span class="badge">First author</span><h3>Self-Supervised Learning for Interventional Image Analytics: Toward Robust Device Trackers</h3><p>Saahil Islam et al.</p><p class="venue">Journal of Medical Imaging, 11(3)</p></div><a href="assets/papers/FIMAE_JMI_2024.pdf" target="_blank" rel="noopener">PDF ↗</a>
+        </article>
+        <article class="publication">
+          <div class="pub-year">2026</div><div><h3>BE-WISER: Class-Aware Weak Slice-Level Supervision for Breast MRI</h3><p>Adarsh B. Panambur, Tri-Thien Nguyen, Saahil Islam et al.</p><p class="venue">2026</p></div><span></span>
+        </article>
+        <article class="publication">
+          <div class="pub-year">2025</div><div><h3>SegResMamba: An Efficient Architecture for 3D Medical Image Segmentation</h3><p>Badhan Kumar Das, Ajay Singh, Saahil Islam, Gengyan Zhao, Andreas Maier</p><p class="venue">arXiv:2503.07766</p></div><span></span>
+        </article>
+        <article class="publication">
+          <div class="pub-year">2024</div><div><h3>Co-ordinate-Based Positional Embedding that Captures Resolution to Enhance Transformer Performance in Medical Image Analysis</h3><p>Badhan Kumar Das et al.</p><p class="venue">Scientific Reports, 14</p></div><span></span>
+        </article>
+        <article class="publication">
+          <div class="pub-year">2023</div><div><h3>AUCReshaping: Improved Sensitivity at High-Specificity</h3><p>Sheethal Bhat et al.</p><p class="venue">Scientific Reports, 13</p></div><span></span>
+        </article>
+        <article class="publication">
+          <div class="pub-year">2021</div><div><h3>On Mathews Correlation Coefficient and Improved Distance Map Loss for Automatic Glacier Calving Front Segmentation in SAR Imagery</h3><p>Amirabbas Davari, Saahil Islam et al.</p><p class="venue">IEEE Transactions on Geoscience and Remote Sensing, 60</p></div><span></span>
+        </article>
+      </div>
+
+      <div class="patent-box">
+        <div><p class="eyebrow">Patents</p><h3>Translating research into protected innovation</h3></div>
+        <ul><li>Self-Supervised Learning for Interventional Image Analysis · US Patent Application 18/419,617</li><li>Technique for Tracking Objects in Medical Imaging Time Series · US Patent Application 19/035,119</li></ul>
+      </div>
+    </section>
+
+    <section id="experience" class="experience-section">
+      <div class="section-shell section-block">
+        <div class="section-heading compact"><p class="eyebrow">Career</p><h2>Experience & education</h2></div>
+        <div class="timeline">
+          <article><div class="timeline-date">2022–2025</div><div><h3>AI Researcher · Siemens Healthineers</h3><p>Developed large-scale spatio-temporal foundation models and clinical AI systems for catheter tracking, balloon-marker detection, stent visualisation, and ECG-free coronary roadmapping.</p></div></article>
+          <article><div class="timeline-date">2022–Present</div><div><h3>PhD Candidate · FAU Pattern Recognition Lab</h3><p>Researching self-supervised spatio-temporal learning for robust image-guided interventions and mentoring Bachelor’s and Master’s students.</p></div></article>
+          <article><div class="timeline-date">2020–2021</div><div><h3>AI Developer · Netarus LLC</h3><p>Built a real-time OCR pipeline for shipping-container identification using object detection, tracking, character recognition, and classical computer vision.</p></div></article>
+          <article><div class="timeline-date">2018–2022</div><div><h3>M.Sc. Computational Engineering · FAU Erlangen–Nürnberg</h3><p>Focused on machine learning, medical imaging, and computer vision. Thesis: image segmentation via fully transformer architectures.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section-shell contact-section">
+      <p class="eyebrow">Let’s connect</p>
+      <h2>Interested in robust AI for medical imaging?</h2>
+      <p>I am open to research, applied AI, and computer vision opportunities where strong technical work can translate into real-world impact.</p>
+      <div class="cta-row center">
+        <a class="button primary" href="mailto:saahil.islam@fau.de">saahil.islam@fau.de</a>
+        <a class="button secondary" href="https://github.com/saahilislam" target="_blank" rel="noopener">GitHub profile</a>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="section-shell"><span>© <span id="year"></span> Saahil Islam</span><span>Built for GitHub Pages</span></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
