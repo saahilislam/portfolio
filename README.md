@@ -1,31 +1,32 @@
-# Saahil Islam — Portfolio Website
+﻿# Saahil Islam — Portfolio
 
-A static, responsive portfolio designed for GitHub Pages.
-
-## Publish at `saahilislam.github.io`
-
-1. Create or open the repository named exactly `saahilislam.github.io`.
-2. Copy everything inside this folder into the repository root.
-3. Commit and push to the `main` branch.
-4. In GitHub, open **Settings → Pages**.
-5. Under **Build and deployment**, choose **Deploy from a branch**.
-6. Select `main` and `/ (root)`, then save.
-
-The site should appear at `https://saahilislam.github.io/` after GitHub finishes deployment.
-
-## Customize
-
-- Replace text in `index.html`.
-- Change design tokens at the top of `styles.css`.
-- Add a Google Scholar link in the hero section once the profile URL is available.
-- Put additional paper PDFs inside `assets/papers/` and add publication entries in `index.html`.
+A lightweight HTML, CSS, and JavaScript portfolio. No build step or runtime dependencies.
 
 ## Local preview
 
-Open `index.html` directly, or run:
+From the parent directory (`portfolio`), run:
 
-```bash
+```powershell
 python -m http.server 8000
 ```
 
-Then visit `http://localhost:8000`.
+Open <http://localhost:8000/saahil-portfolio/>. Stop the server with Ctrl+C.
+To test the exact deployment subdirectory, use the validation server described in `../review/validation.md`.
+
+## GitHub Pages
+
+The intended repository is `saahilislam/portfolio`, served at
+<https://saahilislam.github.io/portfolio/>.
+Copy the **contents** of this folder to that repository's publishing root.
+In Settings → Pages, select the intended branch and `/ (root)` (or the configured publishing folder).
+All local asset, stylesheet, script, and paper links are relative so they work under `/portfolio/`.
+No deployment, commit, or push is performed by editing these files.
+
+## Content and assets
+
+- Edit content in `index.html`, design tokens in `styles.css`, and theme behavior in `script.js`.
+- Keep research illustrations uncropped; project images use `object-fit: contain`.
+- The VLM illustration is conceptual. The project overview contains no manuscript, venue, or unpublished results.
+- Existing scientific papers remain downloadable from `assets/papers/`.
+- No public CV links remain. **`assets/Saahil_Islam_CV.pdf` is still included**: deploying this folder leaves that PDF reachable by direct URL. Removing the link does not remove access. The file has intentionally not been deleted.
+- Siemens dates follow the updated instruction (May 2022–September 2026); the existing CV instead ends that role in September 2025.

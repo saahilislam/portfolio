@@ -3,15 +3,22 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Computer Vision and AI researcher specialising in spatio-temporal foundation models, self-supervised learning, video understanding, tracking, and real-time perception systems." />
+  <meta name="description" content="Computer Vision and AI researcher working on vision-language models, foundation models, image and video understanding, self-supervised learning, robust perception, and applied AI engineering." />
   <meta name="theme-color" content="#0b2239" />
-  <title>Saahil Islam | Computer Vision & AI Researcher</title>
+  <title>Saahil Islam | Computer Vision, Vision-Language Models &amp; AI Researcher</title>
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Saahil Islam | Computer Vision, Vision-Language Models &amp; AI Researcher" />
+  <meta property="og:description" content="Research and applied engineering in vision-language models, foundation models, image and video understanding, self-supervised learning, and reliable perception." />
+  <meta property="og:url" content="https://saahilislam.github.io/portfolio/" />
+  <meta property="og:image" content="https://saahilislam.github.io/portfolio/assets/images/profile.png" />
+  <meta property="og:image:alt" content="Portrait of Saahil Islam" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <a class="skip-link" href="#top">Skip to content</a>
   <header class="site-header">
     <a class="brand" href="#top" aria-label="Saahil Islam home">SI</a>
     <nav aria-label="Primary navigation">
@@ -26,13 +33,13 @@
   <main id="top">
     <section class="hero section-shell">
       <div class="hero-copy">
-        <p class="eyebrow">Computer Vision · Foundation Models · Video Understanding</p>
+        <p class="eyebrow">Computer Vision · Vision-Language Models · Foundation Models</p>
         <h1>Saahil Islam</h1>
-        <h2>Building foundation models and robust AI systems for challenging real-world vision problems.</h2>
-        <p class="hero-text">I am a Computer Vision and AI researcher specialising in spatio-temporal transformers, foundation models, self-supervised learning, video understanding, and real-time perception. My work focuses on learning robust representations from large-scale video data and translating them into practical AI systems across medical imaging, industrial vision, and other challenging real-world domains.</p>
+        <h2>Building intelligent vision systems that learn, understand, and generalize.</h2>
+        <p class="hero-text">I am a Computer Vision and AI researcher with over five years of experience in image and video understanding and robust visual representation learning. I investigate foundation models, vision-language models, self-supervised learning, and reliable perception. My work connects research-driven algorithms and large-scale training with practical detection, tracking, segmentation, and real-time inference across industrial, natural, and medical imaging domains.</p>
         <div class="cta-row">
           <a class="button primary" href="#research">Explore my research</a>
-          <a class="button secondary" href="assets/Saahil_Islam_CV.pdf" target="_blank" rel="noopener">View CV</a>
+          <a class="button secondary" href="#contact">Get in touch</a>
         </div>
         <div class="social-row" aria-label="Professional links">
           <a href="https://github.com/saahilislam" target="_blank" rel="noopener">GitHub</a>
@@ -43,71 +50,90 @@
       </div>
       <div class="portrait-wrap">
         <div class="portrait-ring">
-          <img src="assets/images/profile.png" alt="Portrait of Saahil Islam" />
+          <img src="assets/images/profile.png" width="1402" height="1122" alt="Portrait of Saahil Islam" />
         </div>
         <div class="status-card">
           <span class="status-dot"></span>
-          <div><strong>Based in Erlangen, Germany</strong><br><span>PhD Candidate · Applied AI Researcher</span></div>
+          <div><strong>Based in Erlangen, Germany</strong><br><span>PhD Candidate · Computer Vision &amp; AI Researcher</span></div>
         </div>
       </div>
     </section>
 
-    <section class="metrics section-shell" aria-label="Research highlights">
-      <article><strong>16M+</strong><span>video frames used for foundation-model pretraining<small>angiography and fluoroscopy</small></span></article>
-      <article><strong>87%</strong><span>reduction in maximum balloon-marker error</span></article>
-      <article><strong>61%</strong><span>reduction in maximum small-object tracking error<small>catheter-tip tracking</small></span></article>
-      <article><strong>42 FPS</strong><span>real-time tracking inference<small>device tracking</small></span></article>
-      <article><strong>46%</strong><span>reduction in temporal phase-matching error<small>angiography ↔ fluoroscopy</small></span></article>
+    <section class="metrics section-shell" aria-label="Research and engineering highlights">
+      <article><strong>16M+</strong><span>unlabeled video frames for self-supervised pretraining<small>FIMAE · angiography and fluoroscopy</small></span></article>
+      <article><strong>42 FPS</strong><span>real-time catheter-tip tracking on GPU<small>FIMAE downstream tracker · JMI 2024</small></span></article>
+      <article><strong>87%</strong><span>reduction in maximum balloon-marker tracking error<small>HiFT · versus paper reference methods</small></span></article>
+      <article><strong>99%</strong><span>character classification accuracy<small>Netarus · industrial container-ID system</small></span></article>
+      <article><strong>5+ years</strong><span>computer vision and AI experience<small>research and applied engineering</small></span></article>
     </section>
 
     <section id="research" class="section-shell section-block">
       <div class="section-heading">
         <p class="eyebrow">Featured work</p>
         <h2>Research that connects representation learning to robust real-world perception.</h2>
-        <p>My work follows a common thread: learn motion-aware representations from large-scale video data, then translate them into robust systems for tracking, temporal alignment, segmentation, image enhancement, and real-time perception.</p>
+        <p>I develop methods for learning transferable visual representations, understanding temporal structure, and making reliable predictions under occlusions and distribution shifts. Industrial and medical imaging provide demanding settings for testing these ideas.</p>
       </div>
 
-      <div class="project-grid">
+      <div class="project-grid research-grid">
         <article class="project-card featured">
-          <div class="project-image"><img src="assets/images/unified_page.png" alt="Unified dynamic coronary roadmapping method overview" loading="lazy"></div>
+          <figure class="project-image conceptual-image">
+            <img src="assets/images/VLM_OOD.png" width="1672" height="941" alt="Conceptual illustration of familiar and unfamiliar data in vision-language representation spaces; not an empirical embedding plot" loading="lazy">
+            <figcaption>Conceptual illustration · not an empirical embedding visualization</figcaption>
+          </figure>
           <div class="project-body">
-            <div class="tag-row"><span>Video Alignment &amp; Tracking</span><span>2026</span></div>
-            <h3>Unified ECG-Free Dynamic Coronary Roadmapping</h3>
-            <p>A unified spatio-temporal transformer jointly performs temporal video alignment and occlusion-robust small-object tracking, enabling accurate, real-time dynamic coronary roadmapping without relying on ECG signals.</p>
+            <div class="tag-row"><span>Vision-Language Models · Multimodal Learning · AI Reliability</span><span>Current Research · 2026</span></div>
+            <h3>Vision-Language Models for Zero-Shot Out-of-Distribution Detection</h3>
+            <p>How can AI recognize unfamiliar data beyond its training distribution? I investigate pretrained vision-language models for reliable out-of-distribution detection, combining intermediate visual representations and image–text responses into statistical profiles of familiar data.</p>
+            <ul>
+              <li>Complementary encoder layers selected using information-theoretic criteria.</li>
+              <li>Uncertainty-aware statistical modelling using unlabeled in-distribution calibration data; no backbone fine-tuning or external OOD training data.</li>
+              <li>Distribution-shift evaluation across histopathology, chest X-rays, and brain MRI.</li>
+            </ul>
+            <p>The focus is foundation-model reliability, anomaly detection, and robust multimodal generalization. Work is under review.</p>
+            <div class="link-row"><a href="#contact">Discuss this research</a></div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-image"><img src="assets/images/fimae_page.png" width="1612" height="674" alt="FIMAE spatio-temporal self-supervised pretraining framework" loading="lazy"></div>
+          <div class="project-body">
+            <div class="tag-row"><span>Video Foundation Models</span><span>JMI 2024</span></div>
+            <h3>FIMAE: Self-Supervised Video Foundation Models</h3>
+            <p>How can video models learn motion without frame-level annotations? FIMAE combines video masked autoencoding with frame interpolation to learn spatio-temporal representations from over 16 million unlabeled angiography and fluoroscopy frames. Learning temporal correspondence supports downstream tracking and motivates broader video understanding, temporal reasoning, and label-efficient learning.</p>
+            <div class="link-row">
+              <a href="https://saahilislam.github.io/FIMAE-SSL/" target="_blank" rel="noopener">Project page</a>
+              <a href="assets/papers/FIMAE_JMI_2024.pdf" target="_blank" rel="noopener">Paper</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-image"><img src="assets/images/HIFT.png" width="1448" height="1086" alt="Balloon-marker and catheter-tip tracking examples in fluoroscopy, illustrating occlusions, low contrast, and ambiguous backgrounds" loading="lazy"></div>
+          <div class="project-body">
+            <div class="tag-row"><span>Occlusion-Robust Object Tracking</span><span>MICCAI 2024</span></div>
+            <h3>HiFT: Robust Small-Object Tracking Under Occlusions</h3>
+            <p>A historical feature-guided framework for tracking extremely small objects under severe occlusions, motion, low contrast, and noisy backgrounds. Motion-aware spatio-temporal representations, historical appearance aggregation, structural cues, and trajectory information support robust localization at real-time speeds. Balloon markers and catheter tips illustrate these challenges in interventional video.</p>
+            <div class="link-row">
+              <a href="https://saahilislam.github.io/HIFT/" target="_blank" rel="noopener">Project page</a>
+              <a href="assets/papers/HiFT_MICCAI_2024.pdf" target="_blank" rel="noopener">Paper</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-image"><img src="assets/images/unified_page.png" width="1672" height="941" alt="Unified dynamic coronary roadmapping method overview" loading="lazy"></div>
+          <div class="project-body">
+            <div class="tag-row"><span>Video Alignment &amp; Tracking</span><span>Preprint · 2026</span></div>
+            <h3>Unified Spatio-Temporal Learning for Video Alignment and Tracking</h3>
+            <p>A unified transformer framework jointly solves temporal video alignment and small-object tracking using a shared pretrained representation. Multi-task learning combines sequence matching, robust tracking, and confidence-aware predictions for efficient real-time video understanding. Dynamic coronary roadmapping applies these methods to image-guided interventions without ECG signals.</p>
             <ul>
               <li>Pretrained backbone learned from 16 million angiography and fluoroscopy frames</li>
               <li>Joint phase matching and catheter tracking in one efficient model</li>
               <li>Confidence-aware majority voting for robust temporal predictions</li>
             </ul>
             <div class="link-row">
-              <a href="assets/papers/Unified_DRM_2026.pdf" target="_blank" rel="noopener">Paper ↗</a>
-              <a href="#contact">Discuss this work →</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <div class="project-image"><img src="assets/images/fimae_page.png" alt="FIMAE spatio-temporal self-supervised pretraining framework" loading="lazy"></div>
-          <div class="project-body">
-            <div class="tag-row"><span>Video Foundation Models</span><span>JMI 2024</span></div>
-            <h3>FIMAE: Spatio-Temporal Self-Supervised Pretraining</h3>
-            <p>A large-scale self-supervised video pretraining framework based on frame-interpolation masked autoencoding. FIMAE learns fine inter-frame correspondence and motion-aware representations from unlabeled sequences, producing transferable features for multiple downstream vision tasks. It was developed and evaluated on angiography and fluoroscopy data.</p>
-            <div class="link-row">
-              <a href="https://saahilislam.github.io/FIMAE-SSL/" target="_blank" rel="noopener">Project page ↗</a>
-              <a href="assets/papers/FIMAE_JMI_2024.pdf" target="_blank" rel="noopener">Paper ↗</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <div class="project-image"><img src="assets/images/hift_page.png" alt="HiFT supplementary cue learning and tracking framework" loading="lazy"></div>
-          <div class="project-body">
-            <div class="tag-row"><span>Occlusion-Robust Object Tracking</span><span>MICCAI 2024</span></div>
-            <h3>HiFT: Historical Feature-Guided Tracking</h3>
-            <p>A general tracking framework for very small objects under severe and complete occlusions. It combines motion-preserving spatio-temporal features, supplementary structural cues, historical appearance, and trajectory information. Catheter-tip tracking is its primary medical application.</p>
-            <div class="link-row">
-              <a href="https://saahilislam.github.io/HIFT/" target="_blank" rel="noopener">Project page ↗</a>
-              <a href="assets/papers/HiFT_MICCAI_2024.pdf" target="_blank" rel="noopener">Paper ↗</a>
+              <a href="assets/papers/Unified_DRM_2026.pdf" target="_blank" rel="noopener">Paper</a>
+              <a href="#contact">Discuss this work</a>
             </div>
           </div>
         </article>
@@ -123,28 +149,11 @@
 
       <div class="project-grid">
         <article class="project-card applied-project-card">
-          <div class="project-image"><img src="assets/images/projects/cyclic_ssl_lumen.png" alt="Diagram showing coronary lumen segmentation and imaging-based FFR estimation with Cyclic Self-Supervised Learning" loading="lazy"></div>
-          <div class="project-body">
-            <div class="tag-row"><span>Research Prototype</span><span class="badge">Ongoing research</span></div>
-            <h3>Cyclic Self-Supervised Learning for Lumen Detection</h3>
-            <p>A cyclic pseudo-supervised learning framework for semantic segmentation with limited labels, combining large-scale self-supervised pretraining with iterative vesselness and medialness cue refinement. It is applied to coronary lumen segmentation in angiography.</p>
-            <div class="project-details">
-              <p><strong>Highlights</strong>16 million frame pretraining, cyclic pseudo-label refinement, lumen segmentation, and imaging-based FFR estimation.</p>
-              <p><strong>Results</strong>9.4% reduction in average contour distance, improved vesselness Dice score, and robust coronary lumen detection.</p>
-            </div>
-            <div class="tech-row" aria-label="Technologies used"><span>Semantic Segmentation</span><span>Representation Learning</span><span>Self-Supervised Learning</span><span>Transformers</span><span>Medical Imaging</span><span>PyTorch</span></div>
-            <div class="project-actions">
-              <a class="button secondary" href="assets/papers/Cyclic_SSL.pdf" target="_blank" rel="noopener">PDF</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="project-card applied-project-card">
-          <div class="project-image"><img src="assets/images/projects/container_id_det.jpg" alt="Shipping container detection image showing a detected container and its recognized ID" loading="lazy"></div>
+          <div class="project-image"><img src="assets/images/projects/container_id_det.jpg" width="768" height="534" alt="Shipping container detection image showing a detected container and its recognized ID" loading="lazy"></div>
           <div class="project-body">
             <div class="tag-row"><span>Industrial AI</span><span class="badge">Production system</span></div>
-            <h3>Real-Time Container Detection and OCR</h3>
-            <p>A production-oriented computer vision pipeline for real-time object detection, tracking, OCR, and character recognition, designed for robust operation in challenging outdoor conditions. It enables automatic shipping-container identification.</p>
+            <h3>Real-Time Industrial Computer Vision: Detection, Tracking &amp; OCR</h3>
+            <p>At Netarus LLC, I developed a production-oriented pipeline for natural-image and video processing that combines deep learning and classical computer vision. Real-time object detection, tracking, OCR, and character classification enable container identification under challenging outdoor conditions, including shadows.</p>
             <div class="project-details">
               <p><strong>Built at Netarus LLC</strong>A production-focused system for reliable on-site container identification.</p>
               <p><strong>Results</strong>94% vertical container-ID detection accuracy, 80% horizontal container-ID detection accuracy, and 99% character classification accuracy.</p>
@@ -156,25 +165,29 @@
           </div>
         </article>
 
-        <article class="project-card applied-project-card stent-project">
-          <div class="project-image"><img src="assets/images/stent-visualization-enhanced.png" alt="Enhanced fluoroscopic visualisation of a coronary stent after marker-guided stabilisation and layer decomposition" loading="lazy"></div>
+        <article class="project-card applied-project-card">
+          <div class="project-image"><img src="assets/images/projects/cyclic_ssl_lumen.png" width="1708" height="746" alt="Diagram showing coronary lumen segmentation and imaging-based FFR estimation with Cyclic Self-Supervised Learning" loading="lazy"></div>
           <div class="project-body">
-            <div class="tag-row"><span>Video Enhancement &amp; Tracking</span><span class="badge">Research Prototype</span></div>
-            <h3>Image Enhancement for Stent Visualization</h3>
-            <p>A real-time video stabilisation and image-enhancement pipeline combining small-object detection, temporal tracking, motion compensation, and layer decomposition. It stabilises fluoroscopy sequences around the stent to enhance stent visibility.</p>
+            <div class="tag-row"><span>Research Prototype</span><span class="badge">Ongoing research</span></div>
+            <h3>Label-Efficient Segmentation with Self-Supervised Learning</h3>
+            <p>Training effective segmentation models with limited annotations by combining large-scale self-supervised pretraining, structural priors, and iterative pseudo-label refinement. Coronary lumen segmentation provides the application, using vesselness and medialness cues to refine predictions.</p>
             <div class="project-details">
-              <p><strong>Workflow</strong>Detect and track the two balloon markers; use their positions to align consecutive fluoroscopy frames; stabilise the sequence around the implanted stent; apply layer decomposition and temporal enhancement; produce an image with improved stent visibility.</p>
+              <p><strong>Highlights</strong>16 million frame pretraining, cyclic pseudo-label refinement, lumen segmentation, and imaging-based FFR estimation.</p>
+              <p><strong>Results</strong>9.4% reduction in average contour distance, improved vesselness Dice score, and robust coronary lumen detection.</p>
             </div>
-            <div class="tech-row" aria-label="Technologies used"><span>Object Tracking</span><span>Motion Compensation</span><span>Image Enhancement</span><span>Video Processing</span><span>Medical Imaging</span></div>
+            <div class="tech-row" aria-label="Technologies used"><span>Semantic Segmentation</span><span>Representation Learning</span><span>Self-Supervised Learning</span><span>Transformers</span><span>Medical Imaging</span><span>PyTorch</span></div>
+            <div class="project-actions">
+              <a class="button secondary" href="assets/papers/Cyclic_SSL.pdf" target="_blank" rel="noopener">PDF</a>
+            </div>
           </div>
         </article>
 
         <article class="project-card applied-project-card glacier-project">
-          <div class="project-image"><img src="assets/images/glacier-calving-front-segmentation.png" alt="Glacier calving front segmentation in SAR imagery with ground truth and predicted front lines" loading="lazy"></div>
+          <div class="project-image"><img src="assets/images/glacier-calving-front-segmentation.png" width="1524" height="1456" alt="Glacier calving front segmentation in SAR imagery with ground truth and predicted front lines" loading="lazy"></div>
           <div class="project-body">
             <div class="tag-row"><span>Remote Sensing</span><span class="badge">Published Research</span></div>
-            <h3>Automatic Glacier Calving Front Segmentation</h3>
-            <p>A remote-sensing semantic segmentation system for glacier calving fronts in synthetic aperture radar imagery, using robust loss design, class-imbalance-aware training, and distance-map-based supervision.</p>
+            <h3>Glacier Calving Front Segmentation</h3>
+            <p>Semantic segmentation under extreme class imbalance, using robust loss-function design and distance-map supervision. Applied to glacier calving fronts in synthetic aperture radar imagery, the work addresses generalization to challenging remote-sensing environments.</p>
             <div class="project-details">
               <p><strong>Challenge</strong>Glacier calving fronts occupy only a small fraction of a SAR image, creating extreme class imbalance during semantic segmentation.</p>
               <p><strong>Results</strong>17.43% Dice improvement for calving-front segmentation, improved robustness under extreme class imbalance, and a further gain from the improved distance-map loss.</p>
@@ -183,6 +196,19 @@
             <div class="project-actions">
               <a class="button secondary" href="assets/papers/Glacier_Calving_Front_Segmentation.pdf" target="_blank" rel="noopener">Paper</a>
             </div>
+          </div>
+        </article>
+
+        <article class="project-card applied-project-card stent-project">
+          <div class="project-image"><img src="assets/images/stent-visualization-enhanced.png" width="265" height="288" alt="Enhanced fluoroscopic visualisation of a coronary stent after marker-guided stabilisation and layer decomposition" loading="lazy"></div>
+          <div class="project-body">
+            <div class="tag-row"><span>Video Enhancement &amp; Tracking</span><span class="badge">Research Prototype</span></div>
+            <h3>Video Stabilization and Motion-Guided Image Enhancement</h3>
+            <p>A real-time image-processing pipeline combines motion estimation, object tracking, temporal alignment, video stabilization, and layer decomposition to improve visibility in noisy sequences. Stent visualization in fluoroscopy is the application of this motion-guided enhancement approach.</p>
+            <div class="project-details">
+              <p><strong>Workflow</strong>Detect and track the two balloon markers; use their positions to align consecutive fluoroscopy frames; stabilise the sequence around the implanted stent; apply layer decomposition and temporal enhancement; produce an image with improved stent visibility.</p>
+            </div>
+            <div class="tech-row" aria-label="Technologies used"><span>Object Tracking</span><span>Motion Compensation</span><span>Image Enhancement</span><span>Video Processing</span><span>Medical Imaging</span></div>
           </div>
         </article>
       </div>
@@ -195,11 +221,12 @@
           <h2>Core expertise</h2>
         </div>
         <div class="expertise-grid">
-          <article><span>01</span><h3>Video Understanding</h3><p>Spatio-temporal transformers, temporal correspondence, motion modelling, sequence alignment, feature matching, and video representation learning.</p></article>
-          <article><span>02</span><h3>Foundation Models</h3><p>Large-scale self-supervised pretraining, masked autoencoding, frame interpolation, transfer learning, and reusable visual representations.</p></article>
-          <article><span>03</span><h3>Object Tracking &amp; Perception</h3><p>Small-object tracking, occlusion handling, keypoint detection, segmentation, motion compensation, and real-time inference.</p></article>
-          <article><span>04</span><h3>Applied AI Engineering</h3><p>PyTorch, Python, ONNX, Docker, Linux, HPC clusters, distributed training, deployment-oriented model development, and reproducible experimentation.</p></article>
-          <article><span>05</span><h3>Medical Imaging Applications</h3><p>Angiography, fluoroscopy, MRI, device tracking, lumen segmentation, stent visualisation, and image-guided therapy.</p></article>
+          <article><h3>Computer Vision &amp; Image Understanding</h3><p>Object detection, semantic segmentation, keypoint localization, feature matching, image enhancement, 2D and 3D image analysis, and classical computer vision.</p></article>
+          <article><h3>Video Understanding &amp; Temporal Learning</h3><p>Spatio-temporal transformers, video representation learning, temporal correspondence, object tracking, motion modelling, video alignment, and temporal feature aggregation.</p></article>
+          <article><h3>Foundation Models &amp; Self-Supervised Learning</h3><p>Large-scale pretraining, masked autoencoding, transferable representations, representation learning, transfer learning, and label-efficient learning.</p></article>
+          <article><h3>Vision-Language Models &amp; Multimodal AI</h3><p>Pretrained vision-language models, image–text embeddings, multimodal similarity modelling, zero-shot learning, prompt-based inference, and intermediate representation analysis.</p></article>
+          <article><h3>Robustness, Generalization &amp; AI Reliability</h3><p>Out-of-distribution detection, anomaly detection, distribution shifts, confidence estimation, uncertainty-aware inference, occlusion handling, and statistical feature modelling.</p></article>
+          <article><h3>Applied Machine Learning Engineering</h3><p>Python, PyTorch, ONNX, Docker, Linux, HPC environments, distributed training, large-scale experimentation, reproducible research, model optimization, and real-time inference.</p></article>
         </div>
       </div>
     </section>
@@ -211,13 +238,13 @@
       </div>
       <div class="publication-list">
         <article class="publication first-author">
-          <div class="pub-year">2026</div><div><span class="badge">First author</span><h3>A Unified Model for Highly Accurate ECG-Free Dynamic Coronary Roadmapping Using Spatio-Temporal Transformers</h3><p>Saahil Islam, Sebastian Piat, Venkatesh N. Murthy, Serkan Cimen, Puneet Sharma, Andreas Maier, Florin C. Ghesu</p><p class="venue">arXiv preprint · Medical Image Analysis submission</p></div><a href="assets/papers/Unified_DRM_2026.pdf" target="_blank" rel="noopener">PDF ↗</a>
+          <div class="pub-year">2026</div><div><span class="badge">First author</span><h3>A Unified Model for Highly Accurate ECG-Free Dynamic Coronary Roadmapping Using Spatio-Temporal Transformers</h3><p>Saahil Islam, Sebastian Piat, Venkatesh N. Murthy, Serkan Cimen, Puneet Sharma, Andreas Maier, Florin C. Ghesu</p><p class="venue">Preprint</p></div><a href="assets/papers/Unified_DRM_2026.pdf" target="_blank" rel="noopener">PDF</a>
         </article>
         <article class="publication first-author">
-          <div class="pub-year">2024</div><div><span class="badge">First author</span><h3>A Novel Tracking Framework for Devices in X-ray Leveraging Supplementary Cue-Driven Self-Supervised Features</h3><p>Saahil Islam et al.</p><p class="venue">MICCAI 2024</p></div><a href="assets/papers/HiFT_MICCAI_2024.pdf" target="_blank" rel="noopener">PDF ↗</a>
+          <div class="pub-year">2024</div><div><span class="badge">First author</span><h3>A Novel Tracking Framework for Devices in X-ray Leveraging Supplementary Cue-Driven Self-Supervised Features</h3><p>Saahil Islam et al.</p><p class="venue">MICCAI 2024</p></div><a href="assets/papers/HiFT_MICCAI_2024.pdf" target="_blank" rel="noopener">PDF</a>
         </article>
         <article class="publication first-author">
-          <div class="pub-year">2024</div><div><span class="badge">First author</span><h3>Self-Supervised Learning for Interventional Image Analytics: Toward Robust Device Trackers</h3><p>Saahil Islam et al.</p><p class="venue">Journal of Medical Imaging, 11(3)</p></div><a href="assets/papers/FIMAE_JMI_2024.pdf" target="_blank" rel="noopener">PDF ↗</a>
+          <div class="pub-year">2024</div><div><span class="badge">First author</span><h3>Self-Supervised Learning for Interventional Image Analytics: Toward Robust Device Trackers</h3><p>Saahil Islam et al.</p><p class="venue">Journal of Medical Imaging, 11(3)</p></div><a href="assets/papers/FIMAE_JMI_2024.pdf" target="_blank" rel="noopener">PDF</a>
         </article>
         <article class="publication">
           <div class="pub-year">2026</div><div><h3>BE-WISER: Class-Aware Weak Slice-Level Supervision for Breast MRI</h3><p>Adarsh B. Panambur, Tri-Thien Nguyen, Saahil Islam et al.</p><p class="venue">2026</p></div><span></span>
@@ -232,12 +259,12 @@
           <div class="pub-year">2023</div><div><h3>AUCReshaping: Improved Sensitivity at High-Specificity</h3><p>Sheethal Bhat et al.</p><p class="venue">Scientific Reports, 13</p></div><span></span>
         </article>
         <article class="publication">
-          <div class="pub-year">2021</div><div><h3>On Mathews Correlation Coefficient and Improved Distance Map Loss for Automatic Glacier Calving Front Segmentation in SAR Imagery</h3><p>Amirabbas Davari, Saahil Islam et al.</p><p class="venue">IEEE Transactions on Geoscience and Remote Sensing, 60</p></div><span></span>
+          <div class="pub-year">2021</div><div><h3>On Mathews Correlation Coefficient and Improved Distance Map Loss for Glacier Calving Front Segmentation in SAR Imagery</h3><p>Amirabbas Davari, Saahil Islam et al.</p><p class="venue">IEEE Transactions on Geoscience and Remote Sensing, 60</p></div><span></span>
         </article>
       </div>
 
       <div class="patent-box">
-        <div><p class="eyebrow">Patents</p><h3>Translating research into protected innovation</h3></div>
+        <div><p class="eyebrow">Patent applications</p><h3>Research with practical applications</h3></div>
         <ul><li>Self-Supervised Learning for Interventional Image Analysis · US Patent Application 18/419,617</li><li>Technique for Tracking Objects in Medical Imaging Time Series · US Patent Application 19/035,119</li></ul>
       </div>
     </section>
@@ -246,21 +273,22 @@
       <div class="section-shell section-block">
         <div class="section-heading compact"><p class="eyebrow">Career</p><h2>Experience & education</h2></div>
         <div class="timeline">
-          <article><div class="timeline-date">2022–2025</div><div><h3>AI Researcher · Siemens Healthineers</h3><p>Developed large-scale spatio-temporal foundation models and real-time computer vision systems for video understanding, occlusion-robust object tracking, motion compensation, image enhancement, and temporal sequence alignment, primarily applied to interventional imaging.</p></div></article>
-          <article><div class="timeline-date">2022–Present</div><div><h3>PhD Candidate · FAU Pattern Recognition Lab</h3><p>Researching self-supervised spatio-temporal learning, video foundation models, and robust visual representation learning for challenging real-world imaging problems, while mentoring Bachelor’s and Master’s students.</p></div></article>
-          <article><div class="timeline-date">2020–2021</div><div><h3>AI Developer · Netarus LLC</h3><p>Built a production-oriented, real-time computer vision pipeline for shipping-container identification using object detection, tracking, OCR, character recognition, and classical vision techniques.</p></div></article>
-          <article><div class="timeline-date">2018–2022</div><div><h3>M.Sc. Computational Engineering · FAU Erlangen–Nürnberg</h3><p>Focused on machine learning, medical imaging, and computer vision. Thesis: image segmentation via fully transformer architectures.</p></div></article>
+          <article><div class="timeline-date">May 2022–Sep 2026</div><div><h3>AI Researcher · Siemens Healthineers</h3><p>Developed transformer-based video foundation models with self-supervised learning from millions of unlabeled frames. Built real-time algorithms for tracking, detection, segmentation, and temporal alignment; converted models to ONNX for deployment-oriented integration. Worked with multidisciplinary research and engineering teams to translate AI research into practical industrial applications.</p></div></article>
+          <article><div class="timeline-date">May 2022–Present</div><div><h3>PhD Candidate · FAU Pattern Recognition Lab</h3><p>Conducting independent computer vision and machine learning research in foundation models, self-supervised representation learning, vision-language models, multimodal AI, and out-of-distribution detection. Designing reproducible experiments and benchmarks, contributing scientific publications and patent applications, and mentoring Bachelor’s and Master’s students. PhD ongoing.</p></div></article>
+          <article><div class="timeline-date">Nov 2020–Jun 2021</div><div><h3>AI Developer · Netarus LLC</h3><p>Developed practical, production-oriented AI pipelines for natural-image and video processing in industrial environments. Combined deep learning and classical computer vision for real-time object detection, tracking, OCR, and character recognition in shipping-container identification.</p></div></article>
+          <article><div class="timeline-date">2018–2022</div><div><h3>M.Sc. Computational Engineering · FAU Erlangen–Nürnberg</h3><p>Focused on machine learning and computer vision, including medical image analysis. Master’s thesis: image segmentation via fully transformer architectures.</p></div></article>
         </div>
       </div>
     </section>
 
     <section id="contact" class="section-shell contact-section">
       <p class="eyebrow">Let’s connect</p>
-      <h2>Interested in robust computer vision and real-world AI?</h2>
-      <p>I am open to research and applied AI opportunities in computer vision, foundation models, video understanding, robotics perception, industrial AI, and medical imaging.</p>
+      <h2>Let’s build the next generation of intelligent vision systems.</h2>
+      <p>I am interested in research and engineering opportunities in computer vision, vision-language models, foundation models, image and video understanding, robust perception, and applied machine learning. I am excited about translating modern AI research into reliable solutions for challenging real-world problems across industrial, natural, and medical imaging domains.</p>
       <div class="cta-row center">
         <a class="button primary" href="mailto:saahil.islam@fau.de">saahil.islam@fau.de</a>
         <a class="button secondary" href="https://github.com/saahilislam" target="_blank" rel="noopener">GitHub profile</a>
+        <a class="button secondary" href="https://linkedin.com/in/saahilislam" target="_blank" rel="noopener">LinkedIn</a>
       </div>
     </section>
   </main>
