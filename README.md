@@ -1,4 +1,4 @@
-﻿# Saahil Islam — Portfolio
+# Saahil Islam — Portfolio
 
 A lightweight HTML, CSS, and JavaScript portfolio. No build step or runtime dependencies.
 
@@ -26,7 +26,7 @@ No deployment, commit, or push is performed by editing these files.
 
 - Edit content in `index.html`, design tokens in `styles.css`, and theme behavior in `script.js`.
 - Keep research illustrations uncropped; project images use `object-fit: contain`.
-- The VLM illustration is conceptual. The project overview contains no manuscript, venue, or unpublished results.
+- The CLASP illustration is conceptual. Its project card and preprint entry link to the public arXiv manuscript; no confidential review venue is disclosed.
 - Existing scientific papers remain downloadable from `assets/papers/`.
 - No public CV links remain. **`assets/Saahil_Islam_CV.pdf` is still included**: deploying this folder leaves that PDF reachable by direct URL. Removing the link does not remove access. The file has intentionally not been deleted.
-- Siemens dates follow the updated instruction (May 2022–September 2026); the existing CV instead ends that role in September 2025.
+- Professional experience: FAU AI Researcher from October 2025; Siemens Healthineers from May 2022 to September 2025. Ongoing PhD candidature from May 2022 is listed separately under Education.

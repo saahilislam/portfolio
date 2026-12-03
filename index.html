@@ -33,10 +33,11 @@
   <main id="top">
     <section class="hero section-shell">
       <div class="hero-copy">
-        <p class="eyebrow">Computer Vision · Vision-Language Models · Foundation Models</p>
+        <p class="eyebrow">Foundation Models · Vision-Language Models · Image &amp; Video Understanding</p>
         <h1>Saahil Islam</h1>
+        <p class="professional-identity">Computer Vision &amp; AI Researcher</p>
         <h2>Building intelligent vision systems that learn, understand, and generalize.</h2>
-        <p class="hero-text">I am a Computer Vision and AI researcher with over five years of experience in image and video understanding and robust visual representation learning. I investigate foundation models, vision-language models, self-supervised learning, and reliable perception. My work connects research-driven algorithms and large-scale training with practical detection, tracking, segmentation, and real-time inference across industrial, natural, and medical imaging domains.</p>
+        <p class="hero-text">I am a Computer Vision and AI Researcher at the Pattern Recognition Lab, FAU Erlangen-Nürnberg, with over five years of research and engineering experience. I develop transferable visual representations and reliable AI systems for image and video understanding. Previously at Siemens Healthineers, I developed large-scale self-supervised video foundation models and real-time vision algorithms. My experience spans medical imaging, industrial computer vision, and remote sensing.</p>
         <div class="cta-row">
           <a class="button primary" href="#research">Explore my research</a>
           <a class="button secondary" href="#contact">Get in touch</a>
@@ -54,14 +55,14 @@
         </div>
         <div class="status-card">
           <span class="status-dot"></span>
-          <div><strong>Based in Erlangen, Germany</strong><br><span>PhD Candidate · Computer Vision &amp; AI Researcher</span></div>
+          <div><strong>Based in Erlangen, Germany</strong><br><span>AI Researcher · FAU Pattern Recognition Lab</span></div>
         </div>
       </div>
     </section>
 
     <section class="metrics section-shell" aria-label="Research and engineering highlights">
       <article><strong>16M+</strong><span>unlabeled video frames for self-supervised pretraining<small>FIMAE · angiography and fluoroscopy</small></span></article>
-      <article><strong>42 FPS</strong><span>real-time catheter-tip tracking on GPU<small>FIMAE downstream tracker · JMI 2024</small></span></article>
+      <article><strong>87.54%</strong><span>AUROC on MIDOG near-OOD detection<small>CLASP · UniMedCLIP</small></span></article>
       <article><strong>87%</strong><span>reduction in maximum balloon-marker tracking error<small>HiFT · versus paper reference methods</small></span></article>
       <article><strong>99%</strong><span>character classification accuracy<small>Netarus · industrial container-ID system</small></span></article>
       <article><strong>5+ years</strong><span>computer vision and AI experience<small>research and applied engineering</small></span></article>
@@ -81,16 +82,21 @@
             <figcaption>Conceptual illustration · not an empirical embedding visualization</figcaption>
           </figure>
           <div class="project-body">
-            <div class="tag-row"><span>Vision-Language Models · Multimodal Learning · AI Reliability</span><span>Current Research · 2026</span></div>
-            <h3>Vision-Language Models for Zero-Shot Out-of-Distribution Detection</h3>
-            <p>How can AI recognize unfamiliar data beyond its training distribution? I investigate pretrained vision-language models for reliable out-of-distribution detection, combining intermediate visual representations and image–text responses into statistical profiles of familiar data.</p>
+            <div class="tag-row"><span>Vision-Language Models · Foundation Models · Zero-Shot Learning · AI Reliability</span><span>arXiv Preprint · 2026</span></div>
+            <h3>CLASP: Zero-Shot OOD Detection with Vision-Language Models</h3>
+            <p>How can vision-language models recognize unfamiliar inputs and remain reliable under distribution shifts? CLASP (Complementary Layer Selection and Profiling) jointly profiles intermediate visual representations and structured layer–prompt responses using unlabeled in-distribution calibration data, without backbone fine-tuning, external OOD training data, or test-time adaptation.</p>
             <ul>
-              <li>Complementary encoder layers selected using information-theoretic criteria.</li>
-              <li>Uncertainty-aware statistical modelling using unlabeled in-distribution calibration data; no backbone fine-tuning or external OOD training data.</li>
-              <li>Distribution-shift evaluation across histopathology, chest X-rays, and brain MRI.</li>
+              <li>Information-theoretic selection of complementary encoder layers, with no predefined layer count.</li>
+              <li>Joint modelling of visual embeddings and image–text responses using shrinkage-regularized covariance estimation.</li>
+              <li>Evaluated on histopathology, chest X-rays, and brain MRI using UniMedCLIP and BioMedCLIP.</li>
             </ul>
-            <p>The focus is foundation-model reliability, anomaly detection, and robust multimodal generalization. Work is under review.</p>
-            <div class="link-row"><a href="#contact">Discuss this research</a></div>
+            <p class="research-result"><strong>87.54% AUROC</strong> on MIDOG near-OOD with UniMedCLIP, outperforming confidence-based baselines. Performance depends on the backbone and distribution shift; it does not lead every comparison.</p>
+            <p>The method addresses foundation-model reliability, anomaly detection, multimodal representation learning, and robust visual perception. Evaluation so far is on medical imaging benchmarks.</p>
+            <div class="link-row">
+              <a href="https://arxiv.org/html/2611.28986v1" target="_blank" rel="noopener">Read Paper</a>
+              <a href="https://arxiv.org/abs/2611.28986" target="_blank" rel="noopener">arXiv</a>
+              <a href="https://arxiv.org/pdf/2611.28986" target="_blank" rel="noopener">PDF</a>
+            </div>
           </div>
         </article>
 
@@ -100,6 +106,7 @@
             <div class="tag-row"><span>Video Foundation Models</span><span>JMI 2024</span></div>
             <h3>FIMAE: Self-Supervised Video Foundation Models</h3>
             <p>How can video models learn motion without frame-level annotations? FIMAE combines video masked autoencoding with frame interpolation to learn spatio-temporal representations from over 16 million unlabeled angiography and fluoroscopy frames. Learning temporal correspondence supports downstream tracking and motivates broader video understanding, temporal reasoning, and label-efficient learning.</p>
+            <p><strong>42 FPS</strong> catheter-tip tracking on GPU with the downstream FIMAE tracker (JMI 2024).</p>
             <div class="link-row">
               <a href="https://saahilislam.github.io/FIMAE-SSL/" target="_blank" rel="noopener">Project page</a>
               <a href="assets/papers/FIMAE_JMI_2024.pdf" target="_blank" rel="noopener">Paper</a>
@@ -113,6 +120,7 @@
             <div class="tag-row"><span>Occlusion-Robust Object Tracking</span><span>MICCAI 2024</span></div>
             <h3>HiFT: Robust Small-Object Tracking Under Occlusions</h3>
             <p>A historical feature-guided framework for tracking extremely small objects under severe occlusions, motion, low contrast, and noisy backgrounds. Motion-aware spatio-temporal representations, historical appearance aggregation, structural cues, and trajectory information support robust localization at real-time speeds. Balloon markers and catheter tips illustrate these challenges in interventional video.</p>
+            <p><strong>87% and 61%</strong> reductions in maximum balloon-marker and catheter-tip tracking error, respectively, against the paper’s reference methods.</p>
             <div class="link-row">
               <a href="https://saahilislam.github.io/HIFT/" target="_blank" rel="noopener">Project page</a>
               <a href="assets/papers/HiFT_MICCAI_2024.pdf" target="_blank" rel="noopener">Paper</a>
@@ -126,6 +134,7 @@
             <div class="tag-row"><span>Video Alignment &amp; Tracking</span><span>Preprint · 2026</span></div>
             <h3>Unified Spatio-Temporal Learning for Video Alignment and Tracking</h3>
             <p>A unified transformer framework jointly solves temporal video alignment and small-object tracking using a shared pretrained representation. Multi-task learning combines sequence matching, robust tracking, and confidence-aware predictions for efficient real-time video understanding. Dynamic coronary roadmapping applies these methods to image-guided interventions without ECG signals.</p>
+            <p><strong>46%</strong> reduction in temporal phase-matching error in the roadmapping evaluation.</p>
             <ul>
               <li>Pretrained backbone learned from 16 million angiography and fluoroscopy frames</li>
               <li>Joint phase matching and catheter tracking in one efficient model</li>
@@ -205,6 +214,7 @@
             <div class="tag-row"><span>Video Enhancement &amp; Tracking</span><span class="badge">Research Prototype</span></div>
             <h3>Video Stabilization and Motion-Guided Image Enhancement</h3>
             <p>A real-time image-processing pipeline combines motion estimation, object tracking, temporal alignment, video stabilization, and layer decomposition to improve visibility in noisy sequences. Stent visualization in fluoroscopy is the application of this motion-guided enhancement approach.</p>
+            <p><strong>98.3% success rate across 119 patient cases</strong> in the stent-visualization evaluation.</p>
             <div class="project-details">
               <p><strong>Workflow</strong>Detect and track the two balloon markers; use their positions to align consecutive fluoroscopy frames; stabilise the sequence around the implanted stent; apply layer decomposition and temporal enhancement; produce an image with improved stent visibility.</p>
             </div>
@@ -236,21 +246,34 @@
         <p class="eyebrow">Selected publications</p>
         <h2>Research output</h2>
       </div>
+      <h3 class="publication-group-title">Preprints &amp; manuscripts under review</h3>
       <div class="publication-list">
         <article class="publication first-author">
-          <div class="pub-year">2026</div><div><span class="badge">First author</span><h3>A Unified Model for Highly Accurate ECG-Free Dynamic Coronary Roadmapping Using Spatio-Temporal Transformers</h3><p>Saahil Islam, Sebastian Piat, Venkatesh N. Murthy, Serkan Cimen, Puneet Sharma, Andreas Maier, Florin C. Ghesu</p><p class="venue">Preprint</p></div><a href="assets/papers/Unified_DRM_2026.pdf" target="_blank" rel="noopener">PDF</a>
+          <div class="pub-year">2026</div>
+          <div><span class="badge">First author</span> <span class="badge">Preprint</span>
+            <h3>CLASP: Complementary Layer Selection and Profiling for Zero-Shot OOD Detection using Vision-Language Models</h3>
+            <p><strong>Saahil Islam</strong>, Adarsh Bhandary Panambur, Teodora Spasojevic, Eduardo Castañeda, Andreas Maier</p>
+            <p class="venue">arXiv:2611.28986 · November 2026</p>
+          </div>
+          <div class="publication-links"><a href="https://arxiv.org/html/2611.28986v1" target="_blank" rel="noopener">Read Paper</a><a href="https://arxiv.org/abs/2611.28986" target="_blank" rel="noopener">arXiv</a><a href="https://arxiv.org/pdf/2611.28986" target="_blank" rel="noopener">PDF</a></div>
         </article>
         <article class="publication first-author">
-          <div class="pub-year">2024</div><div><span class="badge">First author</span><h3>A Novel Tracking Framework for Devices in X-ray Leveraging Supplementary Cue-Driven Self-Supervised Features</h3><p>Saahil Islam et al.</p><p class="venue">MICCAI 2024</p></div><a href="assets/papers/HiFT_MICCAI_2024.pdf" target="_blank" rel="noopener">PDF</a>
+          <div class="pub-year">2026</div><div><span class="badge">First author</span><h3>A Unified Model for Highly Accurate ECG-Free Dynamic Coronary Roadmapping Using Spatio-Temporal Transformers</h3><p><strong>Saahil Islam</strong>, Sebastian Piat, Venkatesh N. Murthy, Serkan Cimen, Puneet Sharma, Andreas Maier, Florin C. Ghesu</p><p class="venue">Preprint · Under review</p></div><a href="assets/papers/Unified_DRM_2026.pdf" target="_blank" rel="noopener">PDF</a>
+        </article>
+        <article class="publication">
+          <div class="pub-year">2026</div><div><span class="badge">Preprint · In review</span><h3>BE-WISER: Class-Aware Weak Slice-Level Supervision for Breast MRI</h3><p>Adarsh Bhandary Panambur, Tri-Thien Nguyen, <strong>Saahil Islam</strong>, Michael Uder, Sebastian Bickelhaupt, Andreas Maier, Siming Bayer</p><p class="venue">2026 · Research Square preprint</p></div><a href="https://cris.fau.de/publications/366946593/" target="_blank" rel="noopener">FAU record</a>
+        </article>
+      </div>
+      <h3 class="publication-group-title">Peer-reviewed journals &amp; conference proceedings</h3>
+      <div class="publication-list">
+        <article class="publication">
+          <div class="pub-year">2026</div><div><span class="badge">Conference proceedings</span><h3>SegResMamba: An Efficient Architecture for 3D Medical Image Segmentation</h3><p>Badhan Kumar Das, Ajay Singh, <strong>Saahil Islam</strong>, Gengyan Zhao, Andreas Maier</p><p class="venue">MIDL 2025 · Proceedings of Machine Learning Research, 301:280–292 · published 2026</p></div><a href="https://proceedings.mlr.press/v301/das26a.html" target="_blank" rel="noopener">PMLR</a>
         </article>
         <article class="publication first-author">
-          <div class="pub-year">2024</div><div><span class="badge">First author</span><h3>Self-Supervised Learning for Interventional Image Analytics: Toward Robust Device Trackers</h3><p>Saahil Islam et al.</p><p class="venue">Journal of Medical Imaging, 11(3)</p></div><a href="assets/papers/FIMAE_JMI_2024.pdf" target="_blank" rel="noopener">PDF</a>
+          <div class="pub-year">2024</div><div><span class="badge">First author</span><h3>A Novel Tracking Framework for Devices in X-ray Leveraging Supplementary Cue-Driven Self-Supervised Features</h3><p><strong>Saahil Islam</strong> et al.</p><p class="venue">MICCAI 2024</p></div><a href="assets/papers/HiFT_MICCAI_2024.pdf" target="_blank" rel="noopener">PDF</a>
         </article>
-        <article class="publication">
-          <div class="pub-year">2026</div><div><h3>BE-WISER: Class-Aware Weak Slice-Level Supervision for Breast MRI</h3><p>Adarsh B. Panambur, Tri-Thien Nguyen, Saahil Islam et al.</p><p class="venue">2026</p></div><span></span>
-        </article>
-        <article class="publication">
-          <div class="pub-year">2025</div><div><h3>SegResMamba: An Efficient Architecture for 3D Medical Image Segmentation</h3><p>Badhan Kumar Das, Ajay Singh, Saahil Islam, Gengyan Zhao, Andreas Maier</p><p class="venue">arXiv:2503.07766</p></div><span></span>
+        <article class="publication first-author">
+          <div class="pub-year">2024</div><div><span class="badge">First author</span><h3>Self-Supervised Learning for Interventional Image Analytics: Toward Robust Device Trackers</h3><p><strong>Saahil Islam</strong> et al.</p><p class="venue">Journal of Medical Imaging, 11(3)</p></div><a href="assets/papers/FIMAE_JMI_2024.pdf" target="_blank" rel="noopener">PDF</a>
         </article>
         <article class="publication">
           <div class="pub-year">2024</div><div><h3>Co-ordinate-Based Positional Embedding that Captures Resolution to Enhance Transformer Performance in Medical Image Analysis</h3><p>Badhan Kumar Das et al.</p><p class="venue">Scientific Reports, 14</p></div><span></span>
@@ -259,7 +282,7 @@
           <div class="pub-year">2023</div><div><h3>AUCReshaping: Improved Sensitivity at High-Specificity</h3><p>Sheethal Bhat et al.</p><p class="venue">Scientific Reports, 13</p></div><span></span>
         </article>
         <article class="publication">
-          <div class="pub-year">2021</div><div><h3>On Mathews Correlation Coefficient and Improved Distance Map Loss for Glacier Calving Front Segmentation in SAR Imagery</h3><p>Amirabbas Davari, Saahil Islam et al.</p><p class="venue">IEEE Transactions on Geoscience and Remote Sensing, 60</p></div><span></span>
+          <div class="pub-year">2021</div><div><h3>On Mathews Correlation Coefficient and Improved Distance Map Loss for Automatic Glacier Calving Front Segmentation in SAR Imagery</h3><p>Amirabbas Davari, <strong>Saahil Islam</strong> et al.</p><p class="venue">IEEE Transactions on Geoscience and Remote Sensing, 60</p></div><span></span>
         </article>
       </div>
 
@@ -271,12 +294,47 @@
 
     <section id="experience" class="experience-section">
       <div class="section-shell section-block">
-        <div class="section-heading compact"><p class="eyebrow">Career</p><h2>Experience & education</h2></div>
+        <div class="section-heading compact"><p class="eyebrow">Career</p><h2>Professional experience</h2></div>
         <div class="timeline">
-          <article><div class="timeline-date">May 2022–Sep 2026</div><div><h3>AI Researcher · Siemens Healthineers</h3><p>Developed transformer-based video foundation models with self-supervised learning from millions of unlabeled frames. Built real-time algorithms for tracking, detection, segmentation, and temporal alignment; converted models to ONNX for deployment-oriented integration. Worked with multidisciplinary research and engineering teams to translate AI research into practical industrial applications.</p></div></article>
-          <article><div class="timeline-date">May 2022–Present</div><div><h3>PhD Candidate · FAU Pattern Recognition Lab</h3><p>Conducting independent computer vision and machine learning research in foundation models, self-supervised representation learning, vision-language models, multimodal AI, and out-of-distribution detection. Designing reproducible experiments and benchmarks, contributing scientific publications and patent applications, and mentoring Bachelor’s and Master’s students. PhD ongoing.</p></div></article>
-          <article><div class="timeline-date">Nov 2020–Jun 2021</div><div><h3>AI Developer · Netarus LLC</h3><p>Developed practical, production-oriented AI pipelines for natural-image and video processing in industrial environments. Combined deep learning and classical computer vision for real-time object detection, tracking, OCR, and character recognition in shipping-container identification.</p></div></article>
-          <article><div class="timeline-date">2018–2022</div><div><h3>M.Sc. Computational Engineering · FAU Erlangen–Nürnberg</h3><p>Focused on machine learning and computer vision, including medical image analysis. Master’s thesis: image segmentation via fully transformer architectures.</p></div></article>
+          <article><div class="timeline-date">October 2025 – Present</div><div><h3>AI Researcher · Pattern Recognition Lab, FAU Erlangen-Nürnberg</h3><p class="role-location">Erlangen, Germany</p><p>Researching robust and generalizable visual AI, with a focus on vision-language models, multimodal representations, zero-shot learning, and foundation-model reliability.</p><ul><li>Designed CLASP for zero-shot OOD detection, jointly exploiting complementary visual encoder representations and image–text interactions.</li><li>Investigating robustness across heterogeneous imaging domains and distribution shifts through independent research, experimental benchmarking, and scientific publication.</li><li>Supervising projects in vision-language models, lesion localization, weak supervision, and multimodal image analysis.</li></ul><div class="tech-row" aria-label="Technical focus"><span>Vision-Language Models</span><span>Foundation Models</span><span>Multimodal AI</span><span>Zero-Shot Learning</span><span>OOD Detection</span><span>Robustness</span><span>PyTorch</span></div></div></article>
+          <article><div class="timeline-date">May 2022 – September 2025</div><div><h3>AI and Computer Vision Researcher · Siemens Healthineers</h3><p class="role-location">Erlangen, Germany · Previous position</p><p>Developed advanced image and video understanding algorithms, combining fundamental AI research with deployment-oriented engineering.</p><ul><li>Built spatio-temporal transformer foundation models pretrained on 16M+ medical video frames, using masked modelling and domain-informed self-supervised learning for transferable representations.</li><li>Adapted pretrained models for tracking, keypoint detection, temporal correspondence, motion compensation, and segmentation. HiFT reduced maximum catheter-tip tracking and balloon-marker localization errors by 61% and 87%, respectively.</li><li>Developed temporal alignment algorithms reducing phase-matching error by 46%, and enabled real-time inference through ONNX deployment.</li><li>Developed stent image enhancement achieving a 98.3% success rate across 119 patient cases; contributed first-author publications and two U.S. patent applications.</li></ul><div class="tech-row" aria-label="Technical focus"><span>Computer Vision</span><span>Video Transformers</span><span>Self-Supervised Learning</span><span>Foundation Models</span><span>Object Tracking</span><span>Segmentation</span><span>ONNX</span><span>Real-Time Inference</span></div></div></article>
+          <article><div class="timeline-date">November 2020 – June 2021</div><div><h3>AI Developer · Netarus LLC</h3><p class="role-location">Virginia, USA</p><p>Developed real-time computer vision and OCR for industrial automation and logistics, processing natural-image and video streams in challenging outdoor conditions.</p><ul><li>Built an integrated detection, multi-object tracking, and OCR pipeline that formed the foundation of the SiteTrax production system.</li><li>Combined deep learning with classical computer vision to achieve 99% character classification accuracy, with 94% vertical and 80% horizontal container ID recognition accuracy in real-world video streams.</li></ul><div class="tech-row" aria-label="Technical focus"><span>Object Detection</span><span>Multi-Object Tracking</span><span>OCR</span><span>Natural Images</span><span>Industrial Vision</span><span>Classical Computer Vision</span><span>Real-Time Processing</span></div></div></article>
+          <article><div class="timeline-date">May 2019 – June 2020</div><div><h3>Working Student · Siemens Healthineers</h3><p class="role-location">Forchheim, Germany</p><p>Developed Python-based automation tools for 3D CT reconstruction and anatomical landmark detection. Supported medical image annotation, segmentation-model validation, and image-processing workflows.</p><div class="tech-row" aria-label="Technical focus"><span>Python</span><span>3D Image Processing</span><span>CT Reconstruction</span><span>Landmark Detection</span><span>Automation</span></div></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="section-shell section-block">
+      <div class="section-heading compact"><p class="eyebrow">Academic background</p><h2>Education</h2></div>
+      <div class="timeline">
+          <article><div class="timeline-date">May 2022 – Present</div><div><h3>PhD Candidate</h3><p class="role-location">Pattern Recognition Lab, FAU Erlangen-Nürnberg</p><p>Ongoing doctoral research in computer vision and visual representation learning: foundation models, self-supervised learning, spatio-temporal transformers, video understanding, vision-language models, and robust AI. Includes industrial doctoral research in collaboration with Siemens Healthineers and supervision of Bachelor’s and Master’s students.</p></div></article>
+          <article><div class="timeline-date">October 2018 – February 2022</div><div><h3>M.Sc. in Computational Engineering</h3><p class="role-location">FAU Erlangen-Nürnberg</p><p>Specialization in machine learning, computer vision, and medical image analysis. Master’s thesis: Image Segmentation via Fully-Transformer Architectures.</p></div></article>
+          <article><div class="timeline-date">2013 – 2017</div><div><h3>B.Sc. in Electronics and Communication</h3><p class="role-location">West Bengal University of Technology</p><p>Focus on digital signal processing, numerical optimization, C++, and signals and systems.</p></div></article>
+      </div>
+    </section>
+
+    <section id="collaborative-research" class="expertise-section">
+      <div class="section-shell section-block">
+        <div class="section-heading compact"><p class="eyebrow">Research community</p><h2>Collaborative Research &amp; Mentoring</h2></div>
+        <div class="contribution-grid">
+          <article><h3>Supervision &amp; mentoring</h3><ul>
+            <li>Vision-language models for lesion localization in mammography — project supervision, 2026.</li>
+            <li>Multimodal intracranial aneurysm detection — student mentoring for a MICCAI challenge, 2026.</li>
+          </ul></article>
+          <article><h3>Methodological contributions</h3><ul>
+            <li>BE-WISER: class-aware weak supervision for lesion detection in breast MRI — methodological conceptualization, 2026.</li>
+            <li>Resolution-aware positional embeddings for transformer-based image analysis — methodological contribution.</li>
+            <li>Segmentation with multiple or missing modalities — modality-aware positional encoding.</li>
+            <li>Glacier front segmentation in SAR imagery — loss-function design for extreme class imbalance.</li>
+          </ul></article>
+          <article><h3>Research collaborations</h3><ul>
+            <li>Self-supervised pretraining for endoscopic image segmentation.</li>
+            <li>Efficient transformer architectures for image segmentation.</li>
+          </ul></article>
+        </div>
+        <div class="service-grid">
+          <article><h3>Awards</h3><p><strong>Second place · FAU Pattern Recognition Lab Deep Learning Challenge</strong></p><p>Automatic solar cell defect detection from optical imagery.</p></article>
+          <article><h3>Academic service</h3><ul><li>Tutor and exam development for Deep Learning for Beginners at FAU.</li><li>Peer reviewer for IEEE Transactions on Medical Imaging.</li><li>Mentoring and supervision of Bachelor’s and Master’s research projects.</li></ul></article>
         </div>
       </div>
     </section>
